@@ -1,0 +1,20 @@
+{
+  "name": "rucio_clients",
+  "package": "rucio-clients",
+  "version": "1.0.0",
+  "title": "مكتبة rucio_clients — مكتبة rucio للغة APL للغة APL",
+  "description": "مكتبة rucio للغة APL. كلمات عربية للغة APL تلف حزمة rucio.",
+  "entry": "rucio_clients_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rucio-clients"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rucio_clients"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rucio_clients"
+}
